@@ -28,7 +28,7 @@
 | [**dmn4spark**](https://github.com/IDEA-Research-Group/dmn4spark) | Runs Camunda DMN decision tables over large datasets with Apache Spark | [Tool page](https://grupo.us.es/idea/tools/dmn4spark/) · [Paper](https://doi.org/10.1016/j.dss.2020.113450) |
 | [**conformancechecking4spark**](https://github.com/IDEA-Research-Group/conformancechecking4spark) | Builds XES event logs and solves conformance checking alignments in distributed environments | [Tool page](https://grupo.us.es/idea/tools/cc4spark/) |
 | [**FABIOLA**](https://github.com/IDEA-Research-Group/fabiola-spark-jobs) | Solves constraint optimisation problems over large, heterogeneous datasets | [Tool page](https://grupo.us.es/idea/tools/fabiola/) · [Paper](https://doi.org/10.1016/j.jocs.2020.101180) |
-| [**AMADEUS**](https://github.com/IDEA-Research-Group/AMADEUS) | Analyses vulnerabilities and exploits of configurable systems using feature models | [Repository](https://github.com/IDEA-Research-Group/AMADEUS) |
+| [**AMADEUS**](https://github.com/IDEA-Research-Group/AMADEUS) | Analyses vulnerabilities and exploits of configurable systems using feature models | [Paper](https://doi.org/10.1016/j.jss.2022.111541) |
 | [**ALBA-Assistant**](https://github.com/IDEA-Research-Group/alba-assistant) | Models smart home devices and shows their vulnerabilities, risks and sustainability | [Repository](https://github.com/IDEA-Research-Group/alba-assistant) |
 | [**Data Chameleon**](https://github.com/IDEA-Research-Group/Data-Chameleon) | Transforms complex nested data structures with a concise domain-specific language | [Repository](https://github.com/IDEA-Research-Group/Data-Chameleon) |
 
