@@ -41,6 +41,8 @@ We also take part in [**Secure Chain**](https://securechaindev.github.io), an op
 
 Writing a paper funded by these projects? Use our [acknowledgements generator](https://idea-research-group.github.io/acknowledgements/).
 
+Presenting or writing on behalf of the group? Use our [logos and Word and PowerPoint templates](https://github.com/IDEA-Research-Group/brand-resources).
+
 ## Work with us
 
 Interested in a PhD, a master's thesis, a research stay or a joint project? [Get in touch](https://grupo.us.es/idea/#contact).
